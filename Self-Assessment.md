@@ -1,1 +1,1 @@
-In this section you will find a self-evaluation and the experience of the different members of the team regarding the project
+In this section you will find a self-evaluation and the experience of the different members of the team regarding the project.
