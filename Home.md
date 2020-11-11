@@ -1,6 +1,6 @@
 *****
 # Welcome to the RestaurantChainManagement wiki.
-**Restaurant Chain Management** is a project for the course of Software Engineering II at the Unicersity of Castilla-La Mancha that attempts to automate the following:
+**Restaurant Chain Management** is a project for the course of Software Engineering II at the University of Castilla-La Mancha that attempts to automate the following:
 - The booking process.
 - The orders ordered in each table.
 - The amount of ingredients that are available in the warehouse.
@@ -21,10 +21,12 @@ The structure of this wiki is organized as follows:
 *****
 ## Team Members
 
--
--
--
--
+- Sergio Martínez Cid.
+- Daniel Espinar Jiménez.
+- Piotr Maliszewski.
+- Maciej Nalepa.
+- Jesús Burgos Baena.
+- Guadalupe Plaza Gómez.
 
 *****
 ## Project planification
