@@ -34,3 +34,14 @@ The **A04 team** has the following members:
 - Maciej Nalepa.
 - Jesús Burgos Baena.
 - Guadalupe Plaza Gómez.
+
+In order to work more comfortably, sub-working groups have been established, consisting of:
+- **Work team 1:** 
+  - Sergio Martínez Cid.
+  - Maciej Nalepa.
+- **Work team 2:**
+  - Daniel Espinar Jiménez.
+  - Piotr Maliszewski.
+- **Work team 3:**
+  - Jesús Burgos Baena.
+  - Guadalupe Plaza Gómez.
