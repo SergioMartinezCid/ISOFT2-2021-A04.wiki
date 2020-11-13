@@ -10,13 +10,18 @@ This wiki aims to link the different parts of the project and describe how it ha
 The structure of this wiki is organized as follows:
 - A page for each one of the iterations.
 
-    Each of the iterations will have an independent section.
+    - Each of the iterations will have an independent section.
+
 - Self-Assesment Section.
 
-   Each member of the group will be able to give their point of view about the project, its evolution, things they have learned and what they think is      the final result of the project.
+   - Each member of the group will be able to give their point of view about the project, its evolution, things they have learned and what they think is      the final result of the project.
 - Meeting notes.
 
-   Record of how the project has been organized in each week.
+   - Record of how the project has been organized in each week.
+
+- Project Planification.
+
+   - Detailed information regarding the project planning.
 
 *****
 ## Team Members
