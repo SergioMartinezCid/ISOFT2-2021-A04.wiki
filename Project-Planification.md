@@ -7,7 +7,7 @@ Section that will contain information related to the project planification.
 Information of the project documentation: [Planification](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Planification.docx?d=w8d748f12ac764acd8c1d1e82ec188f2a&csf=1&web=1&e=pv5lTm)
 
 The planning of the project has a duration of approximately **two weeks** although a small modification was made at the beginning of the third week.
- 
+
 To start working on the project, the main functional requirements and use cases were defined, along with priority and possible duration in each of the phases.
 
 
@@ -27,7 +27,9 @@ The project has a duration of nine weeks, where the duration of each of the iter
 
 
 Taking the above table into account, the project will have a **total cost of 5880€**
+The project would be distributed over time as follows:
 
+(insertar foto)
 
 ### Regarding the planning the tools used in the project.
 
