@@ -55,3 +55,56 @@ During this week the work has been divided between small working groups of two p
 - **Work team 2:** Documentation of the use case Making Orders.
 - **Work team 3:** State diagram.
 
+
+A develop branch has been created where team work will create another branch with their corresponding work part, and will make a pull request to the develop branch.
+
+### Use case: Table booking.
+
+The following have been added in the details of the use case
+
+- Notes with information about the use case **Table booking** (1)
+- **One** main event flow (2)
+- **Four** exceptional event flows (3)
+- The functional requirements associated with **Table Booking** (4)
+  - Assignment of the table (REQ001).
+  - Booking of the table (REQ002).
+  Assign a waiter to the table (REQ003).
+
+(insert screenshots)
+
+
+### Use case: Making Orders.
+
+The following have been added in the details of the use case
+
+- Notes with information about the use case **Making Orders**(1)
+- **One** main event flow (2)
+- **Three** exceptional event flows (3)
+- The functional requirements associated with Making Orders (4)
+  - The waiter gets the order (REQ004).
+  - Notify the waiters (REQ005).
+
+(insert screenshots)
+
+### State diagram.
+
+To model the state in which each table is in each moment, a state diagram has been made with Visual Paradigm.
+For the realization of this diagram has had to take into account the possible state in which is each table, being:
+- Free
+- Reserved
+- Busy
+- Asking
+- Waiting for the food
+- Served
+- Waiting for the bill
+- Paying
+- Preparation
+
+The following considerations have been taken into account
+- When a reservation is not made the table is free, this would be the initial state.
+- If a reservation is made and the customer does not appear within a certain time limit, the table returns to the initial state.
+- Although there are two waiting states that were originally intended to be joined, they have been put in the diagram separately.
+- In the end, the table returns to the initial state
+
+(insert photo)
+
