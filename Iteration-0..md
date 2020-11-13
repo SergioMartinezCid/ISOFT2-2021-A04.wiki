@@ -9,7 +9,7 @@ It has been established that the approximate duration of the iteration 0 would b
 
 (poner foto)
 
-During this iteration, the Inception phase will take place at a cost of 1000 €
+During this iteration, the Inception phase will take place at a cost of **1000 €**
 
 ## Introduction week [12/10/2020]
 
