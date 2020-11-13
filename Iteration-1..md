@@ -51,7 +51,7 @@ The general diagram of the use cases would look like this:
 
 During this week the work has been divided between small working groups of two people, so that:
 
-- Work team 1: Documentation of the use case Table booking.
-- Work team 2: Documentation of the use case Making Order.
-- Work team 3: Status diagram.
+- **Work team 1:** Documentation of the use case Table booking.
+- **Work team 2:** Documentation of the use case Making Order.
+- **Work team 3:** State diagram.
 
