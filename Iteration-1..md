@@ -68,7 +68,7 @@ The following have been added in the details of the use case
 - The functional requirements associated with **Table Booking** (4)
   - Assignment of the table (REQ001).
   - Booking of the table (REQ002).
-  Assign a waiter to the table (REQ003).
+  - Assign a waiter to the table (REQ003).
 
 (insert screenshots)
 
