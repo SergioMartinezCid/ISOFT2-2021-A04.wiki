@@ -10,7 +10,7 @@ In this section you can find the links to the documents with what is discussed i
 - ### Week [19/10/2020].
   - [Meeting 21/10/2020](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/_layouts/15/Doc.aspx?action=edit&sourcedoc=%7B2FEA9CD0-8128-4D54-A895-A9679EA4325F%7D)
 
-- ### Week [26//10/2020].
+- ### Week [26/10/2020].
   - [Meeting 30/10/2020](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Meeting%20Notes/Meeting-30-10-2020.docx?d=wa3f3d27868ab493e855414b558376406&csf=1&web=1&e=PjeOgh)
 
 ## November.
