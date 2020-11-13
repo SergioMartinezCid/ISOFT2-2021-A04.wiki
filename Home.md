@@ -21,6 +21,8 @@ The structure of this wiki is organized as follows:
 *****
 ## Team Members
 
+The **A04 team** has the following members:
+
 - Sergio Martínez Cid.
 - Daniel Espinar Jiménez.
 - Piotr Maliszewski.
@@ -28,7 +30,7 @@ The structure of this wiki is organized as follows:
 - Jesús Burgos Baena.
 - Guadalupe Plaza Gómez.
 
-*****
+
 ## Project planification
 
 [Planification](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Planification.docx?d=w8d748f12ac764acd8c1d1e82ec188f2a&csf=1&web=1&e=pv5lTm)
