@@ -69,7 +69,7 @@ During this week the work has been divided between small working groups of two p
 
 A develop branch has been created where team work will create another branch with their corresponding work part, and will make a pull request to the develop branch.
 
-### Use case: Table booking.
+#### Use case: Table booking.
 
 The following have been added in the details of the use case
 
@@ -82,7 +82,7 @@ The following have been added in the details of the use case
   - Assign a waiter to the table (REQ003).
 
 
-### Use case: Making Orders.
+#### Use case: Making Orders.
 
 The following have been added in the details of the use case
 
@@ -94,7 +94,7 @@ The following have been added in the details of the use case
   - Notify the waiters (REQ005).
 
 
-### State diagram.
+#### State diagram.
 
 To model the state in which each table is in each moment, a state diagram has been made with Visual Paradigm.
 For the realization of this diagram has had to take into account the possible state in which is each table, being:
@@ -119,3 +119,33 @@ The following considerations have been taken into account
 </p>
 
 ## Fourth Week [09/11/2020].
+
+During this week we define the classes that will be used in the system:
+
+- Waiter.
+- Table. 
+- Food. 
+- Dish.
+- Drink.
+- Ingredient.
+- Restaurant.
+- Client.
+
+### Tasks that were done.
+
+After a review of the work done the previous days, the tasks for this week are distributed. We have decided that it would be convenient to work again in pairs, that at the moment they remain the same, and that each team works in:
+
+- **Work team 1:** In charge of the analysis and design class diagrams for Use Case 2. 
+- **Work team 2:** In charge of the analysis and design class diagrams for Use Case 1. 
+- **Work team 3:** In charge of specifying the Use Cases 3, 4 and 5. 
+
+We return to work following the structure of the previous week, three issues are created and each team has a certain deadline, in this case will be 13/11/2020, where each team will have to make a pull request to the develop branch.
+
+#### Analysis and design class diagrams for Use Case 1.
+
+
+#### Analysis and design class diagrams for Use Case 1.
+
+#### Specifying the Use Cases 3, 4 and 5. 
+
+
