@@ -173,7 +173,7 @@ The following have been added in the details of the use case:
 
 **Use case: Statisctics production.**
 
-The following have been added in the details of the use case
+The following have been added in the details of the use case:
 
 - Notes with information about the use case Use case **Statisctics production**.
 - **One** main event flow.
