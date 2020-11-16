@@ -148,4 +148,36 @@ We return to work following the structure of the previous week, three issues are
 
 #### Specifying the Use Cases 3, 4 and 5. 
 
+**Use case: Kitchen, Warehouse and Control of ingredients.**
+
+The following have been added in the details of the use case:
+
+- Notes with information about the use case Use case **Kitchen, Warehouse and Control of ingredients**.
+- **One** main event flow.
+- **One** exceptional event flows.
+- The functional requirements associated with **Kitchen, Warehouse and Control of ingredients**.
+  - Update warehouse data (REQ006).
+  - Add ingredients to the warehouse (REQ007).
+
+**Use case: Payment and release of the table.**
+
+The following have been added in the details of the use case:
+
+- Notes with information about the use case Use case **Payment and release of the table**.
+- **One** main event flow.
+- **One** exceptional event flows.
+- The functional requirements associated with **Payment and release of the table**:
+  - Ask for the bill (REQ008).
+  - Paying the bill (REQ009).
+  - Free the table (REQ010).
+
+**Use case: Statisctics production.**
+
+The following have been added in the details of the use case
+
+- Notes with information about the use case Use case **Statisctics production**.
+- **One** main event flow.
+- **One** exceptional event flows.
+- The functional requirements associated with **Statisctics production**:
+  - Generate statistics (REQ011).
 
