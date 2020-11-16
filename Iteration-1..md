@@ -7,7 +7,14 @@ Section that will contain information related to the iteration 1.
 
 It has been established that the approximate duration of the iteration 1 would be of **two weeks**, with a cost of **960€** and taking place in the **Elaboration phase**. This iteration in the project planning will be represented as follows:
 
-(poner foto)
+<p align="left">
+  <img width="130" height="100" src="https://user-images.githubusercontent.com/72973315/99256603-eec14580-2815-11eb-9c36-f65ab17a9339.png">
+</p>
+
+<p align="center">
+  <img width="700" height="300" src="https://user-images.githubusercontent.com/72973315/99256668-08628d00-2816-11eb-8763-82378294583f.png">
+</p>
+
 
 
 ## Third Week [02/11/2020].
