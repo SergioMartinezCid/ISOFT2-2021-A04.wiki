@@ -29,7 +29,7 @@ The project has a duration of nine weeks, where the duration of each of the iter
 Taking the above table into account, the project will have a **total cost of 5880€**
 The project would be distributed over time as follows:
 
-(insertar foto)
+![CalendarOctober](https://user-images.githubusercontent.com/72973315/99251512-c03f6c80-280d-11eb-8154-a0a5704d1d0c.png)
 
 ### Regarding the planning the tools used in the project.
 
