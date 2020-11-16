@@ -7,7 +7,13 @@ Section that will contain information related to the iteration 0.
 
 It has been established that the approximate duration of the iteration 0 would be of **two weeks**, although the duration can be greater than in other iterations, we believe that it is important to dedicate more time since the bases of how the project is going to be developed need time. Taking into account the project planning in the calendar, is represented as follows:
 
-(poner foto)
+<p align="left">
+  <img width="225" height="150" src="https://user-images.githubusercontent.com/72973315/99256198-54f99880-2815-11eb-821f-ea7b1f9287fd.png">
+</p>
+
+<p align="center">
+  <img width="700" height="400" src="https://user-images.githubusercontent.com/72973315/99255972-fa603c80-2814-11eb-98cf-29655df84f98.png">
+</p>
 
 During this iteration, the Inception phase will take place at a cost of **1000 €**
 
