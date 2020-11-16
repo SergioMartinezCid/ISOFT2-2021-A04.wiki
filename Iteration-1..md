@@ -28,7 +28,9 @@ The functional requirements  and the use case diagrams were created. Both diagra
 
 In order to model the system part of the functional requirements, Visual Paradigm has been used to make the requirements diagram.
 
-(insertar foto del diagrama de requisitos)
+<p align="center">
+  <img width="900" height="800" src="https://user-images.githubusercontent.com/72973315/99257033-a2c2d080-2816-11eb-9b07-34970353737b.png">
+</p>
 
 The total functional requirements of the project are **11**.
 
