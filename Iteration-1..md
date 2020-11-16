@@ -54,7 +54,9 @@ We have considered as actors that interact with the system:
 
 The general diagram of the use cases would look like this:
 
-(insert photo)
+<p align="center">
+  <img width="900" height="800" src="https://user-images.githubusercontent.com/72973315/99257229-fdf4c300-2816-11eb-9394-3144c1fe9626.png">
+</p>
 
 ## Fourth Week [09/11/2020].
 
