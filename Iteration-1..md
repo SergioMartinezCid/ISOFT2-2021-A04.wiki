@@ -81,8 +81,6 @@ The following have been added in the details of the use case
   - Booking of the table (REQ002).
   - Assign a waiter to the table (REQ003).
 
-(insert screenshots)
-
 
 ### Use case: Making Orders.
 
@@ -95,7 +93,6 @@ The following have been added in the details of the use case
   - The waiter gets the order (REQ004).
   - Notify the waiters (REQ005).
 
-(insert screenshots)
 
 ### State diagram.
 
@@ -117,5 +114,6 @@ The following considerations have been taken into account
 - Although there are two waiting states that were originally intended to be joined, they have been put in the diagram separately.
 - In the end, the table returns to the initial state
 
-(insert photo)
-
+<p align="left">
+  <img width="2050" height="800" src="https://user-images.githubusercontent.com/72973315/99257687-b4f13e80-2817-11eb-9898-f783aa3ddec1.png">
+</p>
