@@ -58,7 +58,7 @@ The general diagram of the use cases would look like this:
   <img width="900" height="800" src="https://user-images.githubusercontent.com/72973315/99257229-fdf4c300-2816-11eb-9394-3144c1fe9626.png">
 </p>
 
-### Tasks that were done that week.
+### Tasks that were done.
 
 During this week the work has been divided between small working groups of two people, so that:
 
@@ -73,10 +73,10 @@ A develop branch has been created where team work will create another branch wit
 
 The following have been added in the details of the use case
 
-- Notes with information about the use case **Table booking** (1)
-- **One** main event flow (2)
-- **Four** exceptional event flows (3)
-- The functional requirements associated with **Table Booking** (4)
+- Notes with information about the use case **Table booking**.
+- **One** main event flow.
+- **Four** exceptional event flows.
+- The functional requirements associated with **Table Booking**:
   - Assignment of the table (REQ001).
   - Booking of the table (REQ002).
   - Assign a waiter to the table (REQ003).
@@ -86,10 +86,10 @@ The following have been added in the details of the use case
 
 The following have been added in the details of the use case
 
-- Notes with information about the use case **Making Orders**(1)
-- **One** main event flow (2)
-- **Three** exceptional event flows (3)
-- The functional requirements associated with Making Orders (4)
+- Notes with information about the use case **Making Orders**.
+- **One** main flow.
+- **Three** exceptional flows.
+- The functional requirements associated with **Making Orders**:
   - The waiter gets the order (REQ004).
   - Notify the waiters (REQ005).
 
