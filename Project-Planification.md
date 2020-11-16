@@ -15,15 +15,17 @@ To start working on the project, the main functional requirements and use cases 
 A salary of 20€/h was established for each of the six team members, each member being able to work in any of the phases.
 The project has a duration of nine weeks, where the duration of each of the iterations and its cost has been established.
 
-| Iteration | Phase       |  Num. weeks |   Cost       |
-|-----------|-------------|-------------|--------------|
-|    0      | Inception   |      2      |   1000€      |
-|    1      | Elaboration |      2      |    960€      |
-|    2      | Construction|      1      |    480€      |      
-|    3      | Construction|      1      |    480€      |        
-|    4      | Construction|      1      |    480€      |         
-|    5      | Transition  |      1      |    480€      |         
-|    6      | Transition  |      1      |   2000€      |        
+
+| Iteration   | Phase         |  Num. weeks   |   Cost        |
+|:-----------:|:-------------:|:-------------:|--------------:|
+|    0        | Inception     |      2        |   1000€       |
+|    1        | Elaboration   |      2        |    960€       |
+|    2        | Construction  |      1        |    480€       |      
+|    3        | Construction  |      1        |    480€       |        
+|    4        | Construction  |      1        |    480€       |         
+|    5        | Transition    |      1        |    480€       |         
+|    6        | Transition    |      1        |   2000€       |     
+   
 
 
 Taking the above table into account, the project will have a **total cost of 5880€**
