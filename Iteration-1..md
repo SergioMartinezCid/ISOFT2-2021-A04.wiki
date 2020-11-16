@@ -115,5 +115,5 @@ The following considerations have been taken into account
 - In the end, the table returns to the initial state
 
 <p align="left">
-  <img width="1050" height="800" src="https://user-images.githubusercontent.com/72973315/99257687-b4f13e80-2817-11eb-9898-f783aa3ddec1.png">
+  <img width="3050" height="800" src="https://user-images.githubusercontent.com/72973315/99257687-b4f13e80-2817-11eb-9898-f783aa3ddec1.png">
 </p>
