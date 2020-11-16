@@ -58,7 +58,7 @@ The general diagram of the use cases would look like this:
   <img width="900" height="800" src="https://user-images.githubusercontent.com/72973315/99257229-fdf4c300-2816-11eb-9394-3144c1fe9626.png">
 </p>
 
-## Fourth Week [09/11/2020].
+### Tasks that were done that week.
 
 During this week the work has been divided between small working groups of two people, so that:
 
@@ -117,3 +117,5 @@ The following considerations have been taken into account
 <p align="left">
   <img width="3050" height="800" src="https://user-images.githubusercontent.com/72973315/99257687-b4f13e80-2817-11eb-9898-f783aa3ddec1.png">
 </p>
+
+## Fourth Week [09/11/2020].
