@@ -62,8 +62,8 @@ The general diagram of the use cases would look like this:
 
 During this week the work has been divided between small working groups of two people, so that:
 
-- **Work team 1:** Documentation of the use case Table booking.
-- **Work team 2:** Documentation of the use case Making Orders.
+- **Work team 1:** Documentation of the Use Case 2: Making Orders. 
+- **Work team 2:** Documentation of the Use Case 1: Table booking.
 - **Work team 3:** State diagram.
 
 
@@ -144,7 +144,7 @@ We return to work following the structure of the previous week, three issues are
 #### Analysis and design class diagrams for Use Case 1.
 
 
-#### Analysis and design class diagrams for Use Case 1.
+#### Analysis and design class diagrams for Use Case 2.
 
 #### Specifying the Use Cases 3, 4 and 5. 
 
