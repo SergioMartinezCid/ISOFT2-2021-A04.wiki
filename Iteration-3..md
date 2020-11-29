@@ -14,5 +14,41 @@ It has been established that the approximate duration of the iteration 3 would b
   <img width="700" height="430" src="https://user-images.githubusercontent.com/72973315/100541752-38625500-3246-11eb-9e1e-7951eb8fdae1.png">
 </p>
 
-
 ---
+
+## Sixth Week [11/16/2020].
+
+During this week the planning of the project is raised again, saying that in order to get everything in a more organized way it is convenient that we make a **Gantt Diagram** before going any further with the iterations.
+Also some doubts are clarified with the work done the previous weeks before delivering it. 
+
+
+## Tasks that were done.
+
+The way to organize the workload remains the same, except that this week it is decided that two of the work groups will be merged creating a group of **4 people**. Therefore the tasks to be done are the following:
+
+- **Work Team 1:** In charge of the Design of Use Case 4 and part of the Use Case 2 implementation. 
+- **Work Team 2:** In charge of part of the Use Case 1 implementation.
+- **Work Team 3:** In charge of Gantt Diagram and part of the Use Case 1 implementation.
+
+We are in a point of the project where the use of **Maven** is necessary.
+The way of structuring the project also remains the same, therefore independent branches are created from **develop** where everyone will do their part. Even in the case of UC1 implementation a branch is created from this one with the objective of working better. 
+
+### Gantt Diagram.
+
+The Gantt Diagram is made in such a way that the dates of all the work that has been done up to this point are reflected according to reality without changing anything, and the future dates are organized as follows:
+
+**[INSERT IMAGE]**
+
+
+### Design of Use Case 4.
+
+
+
+### Implementation of Use Case 1 (Presentation and Domain).
+
+
+### Implementation of Use Case 1 (Persistence).
+
+
+### Implementation of Use Case 2.
+
