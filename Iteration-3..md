@@ -45,6 +45,16 @@ The Gantt Diagram is made in such a way that the dates of all the work that has 
 
 ### Design of Use Case 4.
 
+During this week the design diagram of Use Case 3 has been created, the different classes have been grouped into three different packages:
+
+- **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(1)**
+  - JPanelPayment.
+
+- **Domain:** here we will find the classes that encapsulate the behavior of the use case specification. **(2)**
+  - PaymentControl.
+  - Order.
+
+
 ### Implementation of Use Case 1 (Persistence).
 
 By means of the code generator of **Visual Paradigm**, the code of the classes **BookingDAO**, **TableDAO** and **WaiterDAO** that belong to the package **Persistence** is created.
@@ -71,3 +81,14 @@ The code of this part will be found:
 
 ### Implementation of Use Case 2.
 
+
+### Other corrections.
+
+As mentioned above other corrections have been made. The design diagram of Use Case 3 incorporates the following changes to fit better in the overall **Design Model Diagram**.
+
+- **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(2)**
+  - JPanelIngredients.
+  - Observer,
+
+- **Domain:** here we will find the classes that encapsulate the behavior of the use case specification. **(1)**
+  - IngredientControl.
