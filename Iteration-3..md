@@ -45,13 +45,22 @@ The Gantt Diagram is made in such a way that the dates of all the work that has 
 
 ### Design of Use Case 4.
 
-
-
-### Implementation of Use Case 1 (Presentation and Domain).
-
-
 ### Implementation of Use Case 1 (Persistence).
 
+By means of the code generator of **Visual Paradigm**, the code of the classes **BookingDAO**, **TableDAO** and **WaiterDAO** that belong to the package **Persistence** is created.
+
+From the branch develop a branch called **implementationUC1** is created and it is imported into Eclipse.
+
+To do this part, we are only interested in the module created with Maven from Use Case 1, so in that module we create a package structure called **com.uclm.esi.isoft2.a04** and within this structure, we will create three packages with the name:
+
+- **com.uclm.esi.isoft2.a04.Presentation**.
+- **com.uclm.esi.isoft2.a04.Presentation**.
+com/uclm/esi/isoft2/a04/Domain/
+com/uclm/esi/isoft2/a04/Persistence/
+
+In each of these packages will be the corresponding code, in this case the classes corresponding to the persistence will be created.
+
+### Implementation of Use Case 1 (Presentation and Domain).
 
 ### Implementation of Use Case 2.
 
