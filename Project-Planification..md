@@ -64,3 +64,9 @@ The architecture of the project is a **monolithic architecture**.
 
 With regard to the planning part with the distribution of work, it has been established that the six members will work in pairs of two, so that each couple will be assigned a part of work each week, in addition each couple will work according to the needs of the project, so they will not always have to work in the same way.
 
+### Gantt Diagram Incorporation.
+
+An update on the project planning is made, so that before moving forward it is decided to make a **Gantt Diagram** around the sixth week.
+
+**[INSERT IMAGE]**
+
