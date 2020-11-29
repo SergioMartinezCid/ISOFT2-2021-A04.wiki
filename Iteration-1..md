@@ -152,8 +152,46 @@ After a review of the work done the previous days, the tasks for this week are d
 
 We return to work following the structure of the previous week, three issues are created and each team has a certain deadline, in this case will be 13/11/2020, where each team will have to make a pull request to the develop branch.
 
+### Analysis and design class diagrams.
+
+The realization of the use case diagram allows us to understand what behavior of the system is desired, but does not describe how to implement it.
+That is why it has been considered necessary to make a diagram of classes of analysis and design, specifically the week of [09/11/2020] it has been decided that this diagrams will be made for the Use Case 1 and 2.
+
 #### Analysis and design class diagrams for Use Case 1.
 
+For the case of use 1 we will have three classes and the type of this classes will be:
+
+- Booking: **Entity Class << entity >>**.
+- Table: **Entity Class << entity >>**.
+- Waiter: **Entity Class << entity >>**.
+
+<p align="center">
+  <img width="650" height="375" src="https://user-images.githubusercontent.com/72973315/100538922-01cf0f00-3233-11eb-82dd-8ec1abea7df7.png">
+</p>
+
+For the design diagram, the different classes have been grouped into three different packages:
+- **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(1)**
+  - IU_Booking.
+
+- **Domain:** here we will find the classes that encapsulate the behavior of the use case specification. **(6)**
+  - Table.
+  - TableBooking.
+  - Waiter.
+  - Booking.
+  - TableImplementation.
+  - WaiterImplementation.
+
+- Persistence: in this package will be the classes that are used to model the persistence of the information. **(4)**
+  - Broker.
+  - TableDAO.
+  - BookingDAO.
+  - WaiterDAO.
+
+The diagram would look like this:
+
+<p align="center">
+  <img width="2000" height="700" src="https://user-images.githubusercontent.com/72973315/100539418-9ab35980-3236-11eb-972c-19a25fe8e3f4.jpg">
+</p>
 
 #### Analysis and design class diagrams for Use Case 2.
 
