@@ -15,3 +15,29 @@ It has been established that the approximate duration of the iteration 2 would b
 </p>
 
 
+---
+
+## Fifth week Week [16/11/2020].
+
+During the fifth week it has been established that iteration 2 will begin, so after making a review of the work that has already been done, we decided that because the iteration has changed, to talk more in detailed  about the objectives of this phase, so in order to do a better work it has been decided to go deeper in the diagrams that we already have and correct some details.
+
+### Tasks that were done.
+
+The work structure that had already been implemented in the previous iteration is still maintained, and it is decided that the work to be done for this week is the following:
+
+- **Work team 1:** In charge of correcting the design diagram of the Use Case 2. 
+- **Work team 2:** In charge of correcting the design diagram of the Use Case 1.
+- **Work team 3:** In charge of making the design diagram of the Use Case 3.
+
+In order to work in a parallel and efficient way, we return to the method that each member of the team works in an independent branch emerging from **develop**, and once the work is done, a commit is made followed by its corresponding **pull request**.
+Each task will have an associated **issue**. 
+
+**Correcting the design diagram of the Use Case 1.**
+
+**Correcting the design diagram of the Use Case 2.**
+
+**design diagram of the Use Case 3.**
+
+
+
+
