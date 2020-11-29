@@ -19,7 +19,9 @@ It has been established that the approximate duration of the iteration 3 would b
 ## Sixth Week [11/16/2020].
 
 During this week the planning of the project is raised again, saying that in order to get everything in a more organized way it is convenient that we make a **Gantt Diagram** before going any further with the iterations.
-Also some doubts are clarified with the work done the previous weeks before delivering it. 
+
+Some adjustments were made, like the correction of the **Design Diagram 3** and the removal of some errors in the **Design Diagram 1** that did not allow a proper code generation with Visual Paradigm.
+Also, some doubts are clarified with the work done the previous weeks before delivering it. 
 
 
 ## Tasks that were done.
