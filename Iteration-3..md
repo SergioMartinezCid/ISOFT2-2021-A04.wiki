@@ -52,7 +52,7 @@ For the **Analysis Diagram** we will have three classes, which type will be:
 - Order: **Entity Class << entity >>**.
 
 <p align="center">
-  <img width="650" height="375" src="https://user-images.githubusercontent.com/72973315/100543606-56818280-3251-11eb-8369-29ab3e6a7613.png">
+  <img width="500" height="300" src="https://user-images.githubusercontent.com/72973315/100543606-56818280-3251-11eb-8369-29ab3e6a7613.png">
 </p>
 
 
