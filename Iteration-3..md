@@ -92,6 +92,36 @@ The code of this part will be found:
 
 ### Implementation of Use Case 2.
 
+By means of the code generator of Visual Paradigm, the code of the classes of their respective packages are created:
+
+- **Presentation**
+  - JPanelFood.
+  - JPanelOrder.
+
+- **Domain**
+
+  - Beverage.
+  - Dish.
+  - FoodImplementation.
+  - IngredientImplementation.
+  - OrderControl.
+  - OrderImplementation.
+
+-**Persistance**
+
+  - FoodDAO.
+  - IngredientDAO.
+  - OrderDAO.
+
+From the branch develop a branch called **implementationUC2** is created.
+
+We are only interested in the module created with Maven from Use Case 2, so in that module we create a package structure called es.uclm.esi.isoft2.a04 and within this structure, we will create three packages with the name:
+
+- **es.uclm.esi.isoft2.a04.Presentation**.
+- ** es.uclm.esi.isoft2.a04.Domain**.
+- **es.uclm.esi.isoft2.a04.Persistence**.
+
+In each of these packages will be the corresponding code for the classes, However, this use case is very large and the implementation has not been fully completed.
 
 ### Other corrections.
 
