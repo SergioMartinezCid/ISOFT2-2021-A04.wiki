@@ -38,6 +38,25 @@ Each task will have an associated **issue**.
 
 **design diagram of the Use Case 3.**
 
+During this week the design diagram of Use Case 3 has been created, the different classes have been grouped into three different packages:
 
+- **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(2)**
+  - JPanelIngredients.
+  - Update.
 
+- **Domain:** here we will find the classes that encapsulate the behavior of the use case specification. **(8)**
+  - Order.
+  - Update.
+  - Cooker.
+  - Barman.
+  - FoodImplementation.
+  - IngredientImplementation.
+  - Food.
+  - Ingredient.
+
+- Persistence: in this package will be the classes that are used to model the persistence of the information. **(4)**
+  - Broker.
+  - OrderDAO.
+  - WarehouseDAO.
+  - IngredientDAO.
 
