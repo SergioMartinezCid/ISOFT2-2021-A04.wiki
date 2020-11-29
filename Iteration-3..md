@@ -43,9 +43,20 @@ The Gantt Diagram is made in such a way that the dates of all the work that has 
 **[INSERT IMAGE]**
 
 
-### Design of Use Case 4.
+### Analysis and Design class diagrams for Use Case 4.
 
-During this week the design diagram of Use Case 3 has been created, the different classes have been grouped into three different packages:
+For the **Analysis Diagram** we will have three classes, which type will be:
+
+- PaymentInterface: **Interface Class << boundary >>**.
+- PaymentController: **Control Class << control >>**.
+- Order: **Entity Class << entity >>**.
+
+<p align="center">
+  <img width="650" height="375" src="https://user-images.githubusercontent.com/72973315/100543606-56818280-3251-11eb-8369-29ab3e6a7613.png">
+</p>
+
+
+During this week the design diagram of Use Case 4 has been created, the different classes have been grouped into three different packages:
 
 - **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(1)**
   - JPanelPayment.
