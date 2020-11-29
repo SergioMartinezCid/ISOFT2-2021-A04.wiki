@@ -189,6 +189,43 @@ For the design diagram, the different classes have been grouped into three diffe
 
 #### Analysis and design class diagrams for Use Case 2.
 
+Similar to the Use Case 1 in the Use Case 2 we will have four classes, which typ will be:
+
+- Table2: **Entity Class << entity >>**.
+- Order: **Entity Class << entity >>**.
+- Dish: **Entity Class << entity >>**.
+- Ingredients: **Entity Class << entity >>**.
+
+<p align="center">
+  <img width="650" height="375" src="https://user-images.githubusercontent.com/72973315/100539653-3c877600-3238-11eb-86b4-627a02ba9640.png">
+</p>
+
+Also, for the design diagram, the different classes have been grouped into three different packages:
+- **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(3)**
+  - JPanelOrder.
+  - Observer.
+  - JPanelFood.
+
+- **Domain:** here we will find the classes that encapsulate the behavior of the use case specification. **(12)**
+  - Order.
+  - Subject.
+  - OrderList.
+  - Beverage.
+  - OrderImplementation.
+  - FoodImplementation.
+  - IngredientImplementation.
+  - Waiter.
+  - Table.
+  - Dish.
+  - Food.
+  - Ingredient.
+
+- Persistence: in this package will be the classes that are used to model the persistence of the information. **(4)**
+  - Broker.
+  - OrderDAO.
+  - FoodDAO.
+  - IngredientDAO.
+
 #### Specifying the Use Cases 3, 4 and 5. 
 
 **Use case: Kitchen, Warehouse and Control of ingredients.**
