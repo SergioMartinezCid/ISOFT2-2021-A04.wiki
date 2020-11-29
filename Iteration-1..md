@@ -203,7 +203,7 @@ For the design diagram, the different classes have been grouped into three diffe
 <a name="item5"></a>
 #### Analysis and design class diagrams for Use Case 2.
 
-Similar to the Use Case 1 in the Use Case 2 we will have four classes, which typ will be:
+Similar to the Use Case 1 in the Use Case 2 we will have four classes, which type will be:
 
 - Table2: **Entity Class << entity >>**.
 - Order: **Entity Class << entity >>**.
