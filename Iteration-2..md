@@ -44,7 +44,7 @@ Adaptation of design diagram 1 to the general design diagram.
 
 Adaptation of design diagram 2 to the general design diagram.
 
-##3 Design diagram of the Use Case 3.
+### Design diagram of the Use Case 3.
 
 During this week the design diagram of Use Case 3 has been created, the different classes have been grouped into three different packages:
 
