@@ -23,6 +23,7 @@ During this interaction important diagrams have been defined for the development
 * [State diagram.](#item3)
 * [Analysis and design class diagrams for Use Case 1.](#item4)
 * [Analysis and design class diagrams for Use Case 2.](#item5)
+* [General Design Model.](#item6)
  
 ---
 
@@ -152,6 +153,7 @@ During this week we define the classes that will be used in the system:
 - Restaurant.
 - Client.
 
+
 ### Tasks that were done.
 
 After a review of the work done the previous days, the tasks for this week are distributed. We have decided that it would be convenient to work again in pairs, that at the moment they remain the same, and that each team works in:
@@ -273,3 +275,26 @@ The following have been added in the details of the use case:
 - The functional requirements associated with **Statisctics production**:
   - Generate statistics (REQ011).
 
+<a name="item6"></a>
+## General Design Model Diagram.
+
+During this week's meeting a possible general use case diagram of the system was established.
+Its structure consists of two packages:
+- **Application**
+  - The Application package will have a sub-package, **presentation**, that will include the classes:
+
+    - JApplication.
+    - JApplicationWindow.
+
+- **General**
+  - The General package will have two sub-packages, **domain** and **persistance**, that will include the classes:
+   - Domain
+     - Subject.
+     - Observer.
+     - Table.
+     - Order.
+     - Waiter.
+     - Food.
+     - Ingredient.
+   - Persistence
+     - A singleton class.
