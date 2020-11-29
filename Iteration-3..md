@@ -54,13 +54,20 @@ From the branch develop a branch called **implementationUC1** is created and it 
 To do this part, we are only interested in the module created with Maven from Use Case 1, so in that module we create a package structure called **com.uclm.esi.isoft2.a04** and within this structure, we will create three packages with the name:
 
 - **com.uclm.esi.isoft2.a04.Presentation**.
-- **com.uclm.esi.isoft2.a04.Presentation**.
-com/uclm/esi/isoft2/a04/Domain/
-com/uclm/esi/isoft2/a04/Persistence/
+- **com.uclm.esi.isoft2.a04.Domain**.
+- **com.uclm.esi.isoft2.a04.Persistence**.
 
 In each of these packages will be the corresponding code, in this case the classes corresponding to the persistence will be created.
 
 ### Implementation of Use Case 1 (Presentation and Domain).
+
+By means of the code generator of **Visual Paradigm**, the code of the classes **Booking**, **TableBooking**, **TableImplementation** and **WaiterImplementation** that belong to the package of **Domain**, and the class **IU_Booking** that belongs to the package **Presentation** are created.
+
+From the branch develop a branch called **implementationUC1** is created and from that branch another one called **moduleImplementationUC1** is created. This will allow the two teams working on the implementation of Use Case 1 to work independently.
+
+The code of this part will be found:
+- **com.uclm.esi.isoft2.a04.Presentation**.
+- **com.uclm.esi.isoft2.a04.Domain**.
 
 ### Implementation of Use Case 2.
 
