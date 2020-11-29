@@ -31,6 +31,7 @@ The way to organize the workload remains the same, except that this week it is d
 - **Work Team 3:** In charge of Gantt Diagram and part of the Use Case 1 implementation.
 
 We are in a point of the project where the use of **Maven** is necessary.
+
 The way of structuring the project also remains the same, therefore independent branches are created from **develop** where everyone will do their part. Even in the case of UC1 implementation a branch is created from this one with the objective of working better. 
 
 ### Gantt Diagram.
