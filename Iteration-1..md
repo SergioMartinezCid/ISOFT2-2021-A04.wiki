@@ -24,7 +24,8 @@ During this interaction important diagrams have been defined for the development
 * [Analysis and design class diagrams for Use Case 1.](#item4)
 * [Analysis and design class diagrams for Use Case 2.](#item5)
  
- 
+---
+
 ## Third Week [02/11/2020].
 
 After reviewing what has been done in the previous weeks, we begin to define the tasks to be done for this new iteration.
