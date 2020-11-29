@@ -15,7 +15,9 @@ It has been established that the approximate duration of the iteration 0 would b
   <img width="700" height="400" src="https://user-images.githubusercontent.com/72973315/99255972-fa603c80-2814-11eb-98cf-29655df84f98.png">
 </p>
 
-During this iteration, the Inception phase will take place at a cost of **1000 €**
+During this iteration, the **Inception phase** will take place at a cost of **1000 €**.
+
+---
 
 ## Introduction week [12/10/2020]
 
