@@ -52,7 +52,7 @@ For the **Analysis Diagram** we will have three classes, which type will be:
 - Order: **Entity Class << entity >>**.
 
 <p align="center">
-  <img width="500" height="300" src="https://user-images.githubusercontent.com/72973315/100543606-56818280-3251-11eb-8369-29ab3e6a7613.png">
+  <img width="900" height="300" src="https://user-images.githubusercontent.com/72973315/100543606-56818280-3251-11eb-8369-29ab3e6a7613.png">
 </p>
 
 
@@ -94,6 +94,16 @@ The code of this part will be found:
 
 
 ### Other corrections.
+
+For the **Analysis Diagram** of the Use Case 3 we will have three classes, which types will be:
+
+- IngredientInterface: **Interface Class << boundary >>**.
+- IngredientController: **Control Class << control >>**.
+- Ingredient: **Entity Class << entity >>**.
+
+<p align="center">
+  <img width="900" height="300" src="https://user-images.githubusercontent.com/72973315/100543671-b546fc00-3251-11eb-9a00-da9fdbbbb051.png">
+</p>
 
 As mentioned above other corrections have been made. The design diagram of Use Case 3 incorporates the following changes to fit better in the overall **Design Model Diagram**.
 
