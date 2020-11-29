@@ -190,7 +190,7 @@ For the design diagram, the different classes have been grouped into three diffe
 The diagram would look like this:
 
 <p align="left">
-  <img width="2000" height="750" src="https://user-images.githubusercontent.com/72973315/100539418-9ab35980-3236-11eb-972c-19a25fe8e3f4.jpg">
+  <img width="5000" height="750" src="https://user-images.githubusercontent.com/72973315/100539418-9ab35980-3236-11eb-972c-19a25fe8e3f4.jpg">
 </p>
 
 #### Analysis and design class diagrams for Use Case 2.
