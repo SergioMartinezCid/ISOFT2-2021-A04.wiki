@@ -17,7 +17,7 @@ It has been established that the approximate duration of the iteration 2 would b
 
 ---
 
-## Fifth week Week [16/11/2020].
+## Fifth Week [16/11/2020].
 
 During the fifth week it has been established that iteration 2 will begin, so after making a review of the work that has already been done, we decided that because the iteration has changed, to talk more in detailed  about the objectives of this phase, so in order to do a better work it has been decided to go deeper in the diagrams that we already have and correct some details.
 
