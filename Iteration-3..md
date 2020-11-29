@@ -40,7 +40,7 @@ The way of structuring the project also remains the same, therefore independent 
 
 The Gantt Diagram is made in such a way that the dates of all the work that has been done up to this point are reflected according to reality without changing anything, and the future dates are organized as follows:
 
-**[INSERT IMAGE]**
+![](https://user-images.githubusercontent.com/72973315/100547588-e500fe80-3267-11eb-80ed-6f6f5e22f7fd.png)
 
 
 ### Analysis and Design class diagrams for Use Case 4.
