@@ -15,15 +15,23 @@ It has been established that the approximate duration of the iteration 1 would b
   <img width="700" height="300" src="https://user-images.githubusercontent.com/72973315/99256668-08628d00-2816-11eb-8763-82378294583f.png">
 </p>
 
+During this interaction important diagrams have been defined for the development of the project, being the following:
 
-
+## Diagrams Index.
+* [Functional Requirement Diagram.](#item1)
+* [Use Case Diagram.](#item2)
+* [State diagram.](#item3)
+* [Analysis and design class diagrams for Use Case 1.](#item4)
+* [Analysis and design class diagrams for Use Case 2.](#item5)
+ 
+ 
 ## Third Week [02/11/2020].
 
 After reviewing what has been done in the previous weeks, we begin to define the tasks to be done for this new iteration.
 
 The functional requirements  and the use case diagrams were created. Both diagrams will be in the Visual Paradigm file of the project, being the **version 1.0.0**.
 
-
+<a name="item1"></a>
 ### Requirements diagram.
 
 In order to model the system part of the functional requirements, Visual Paradigm has been used to make the requirements diagram.
@@ -34,6 +42,7 @@ In order to model the system part of the functional requirements, Visual Paradig
 
 The total functional requirements of the project are **11**.
 
+<a name="item2"></a>
 ### Use case diagram.
 
 Although it could be considered that there are more use cases, for the realization of the project and the diagram, the following cases of use have been considered:
@@ -104,7 +113,7 @@ The following have been added in the details of the use case
   - The waiter gets the order (REQ004).
   - Notify the waiters (REQ005).
 
-
+<a name="item3"></a>
 #### State diagram.
 
 To model the state in which each table is in each moment, a state diagram has been made with Visual Paradigm.
@@ -157,6 +166,7 @@ We return to work following the structure of the previous week, three issues are
 The realization of the use case diagram allows us to understand what behavior of the system is desired, but does not describe how to implement it.
 That is why it has been considered necessary to make a diagram of classes of analysis and design, specifically the week of [09/11/2020] it has been decided that this diagrams will be made for the Use Case 1 and 2.
 
+<a name="item4"></a>
 #### Analysis and design class diagrams for Use Case 1.
 
 For the case of use 1 we will have three classes and the type of this classes will be:
@@ -187,6 +197,7 @@ For the design diagram, the different classes have been grouped into three diffe
   - BookingDAO.
   - WaiterDAO.
 
+<a name="item5"></a>
 #### Analysis and design class diagrams for Use Case 2.
 
 Similar to the Use Case 1 in the Use Case 2 we will have four classes, which typ will be:
