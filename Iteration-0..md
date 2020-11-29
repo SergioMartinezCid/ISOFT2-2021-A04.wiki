@@ -44,9 +44,3 @@ The number of functional requirements that had been defined previously were modi
 ## Second week [26/10/2020].
  
 During the second week of the realization of iteration 0, some changes were made respect to the planning of the project before starting. These changes are related to the definition of requirements and adjustments in the time to be spent per use case in the different phases.
-
-## Gantt Diagram Incorporation.
-
-An update on the project planning is made, so that before moving forward it is decided to make a **Gantt Diagram** around the sixth week.
-
-**[INSERT IMAGE]**
