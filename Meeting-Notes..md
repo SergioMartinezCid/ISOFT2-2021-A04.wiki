@@ -4,6 +4,7 @@ In this section you can find the links to the documents with what is discussed i
 
 ****
 ## October.
+
 - ### Week [12/10/2020].
   - [Meeting 16/10/2020](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/_layouts/15/doc2.aspx?sourcedoc=%7B66CDAD86-4752-4C05-BC0A-43E62FC5A1CF%7D&file=Meeting-16-10-2020.docx&action=edit&mobileredirect=true&wdPreviousSession=69bd049a-5602-49ef-8d7e-bea862b73bf4&wdOrigin=TEAMS-ELECTRON.teams.undefined)
 
@@ -25,4 +26,7 @@ In this section you can find the links to the documents with what is discussed i
 
 - ### Week [16/11/2020].
   - [Meeting 20/11/2020](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Meeting%20Notes/Meeting-2020-11-20.docx?d=w1a9cfc93a90641d892751d98498198f0&csf=1&web=1&e=pKl2ES)
+
+- ### Week [23/11/2020].
+  - [Meeting 28/11/2020](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Meeting%20Notes/Meeting-2020-11-28.docx?d=w6075eaacded749bc8265af81d5d070ab&csf=1&web=1&e=gsxcsL)
   
