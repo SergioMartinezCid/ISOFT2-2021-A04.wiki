@@ -7,7 +7,7 @@ Section that will contain information related to the iteration 2.
 It has been established that the approximate duration of the iteration 2 would be of **one week**, with a cost of **480€** and taking place in the **Construction phase**. This iteration in the project planning will be represented as follows:
 
 <p align="left">
-  <img width="130" height="100" src="https://user-images.githubusercontent.com/72973315/100540326-fe408580-323c-11eb-8704-92d8b338d8fe.png">
+  <img width="135" height="100" src="https://user-images.githubusercontent.com/72973315/100540326-fe408580-323c-11eb-8704-92d8b338d8fe.png">
 </p>
 
 <p align="center">
