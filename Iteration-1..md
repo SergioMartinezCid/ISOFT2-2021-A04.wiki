@@ -44,6 +44,17 @@ Although it could be considered that there are more use cases, for the realizati
 - Payment and release of the table.
 - Statistics production.
 
+From the total of functional requirements that were extracted from the practice statement, five were selected in such a way that one **Use Case** will be matched to one **Functional Requirement**, this can be seen in better detail in the project [planning](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Planification.docx?d=w8d748f12ac764acd8c1d1e82ec188f2a&csf=1&web=1&e=pv5lTm), anyway we would have as a result the following table:
+
+| **Number**  | **Goal**                                       | 
+|:-----------:|------------------------------------------------|
+|    FR. 1    | Table booking                                  |      
+|    FR. 2    | Making Orders                                  |     
+|    FR. 3    | Kitchen, Warehouse and Control of ingredients  |          
+|    FR. 4    | Payment and release of the table               |            
+|    FR. 5    | Statistics production                          |          
+
+
 We have considered as actors that interact with the system:
 
 - **Room Head:** person in charge of interacting with the system to make the reservation requested by the client.
