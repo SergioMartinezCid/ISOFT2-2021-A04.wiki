@@ -32,11 +32,19 @@ The work structure that had already been implemented in the previous iteration i
 In order to work in a parallel and efficient way, we return to the method that each member of the team works in an independent branch emerging from **develop**, and once the work is done, a commit is made followed by its corresponding **pull request**.
 Each task will have an associated **issue**. 
 
+### Correction of the design diagrams.
+
+During the previous week although the design diagrams of the use case 1 and 2 were made, it was overlooked that a common design diagram was needed to design all at once without problems, therefore a common design diagram was made, this took place in the last itetion and the adaptation of the design diagrams 1 and 2 to the new general diagram created was left for iteration 2.
+
 **Correcting the design diagram of the Use Case 1.**
+
+Adaptation of design diagram 1 to the general design diagram.
 
 **Correcting the design diagram of the Use Case 2.**
 
-**design diagram of the Use Case 3.**
+Adaptation of design diagram 2 to the general design diagram.
+
+##3 Design diagram of the Use Case 3.
 
 During this week the design diagram of Use Case 3 has been created, the different classes have been grouped into three different packages:
 
