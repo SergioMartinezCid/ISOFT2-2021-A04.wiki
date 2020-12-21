@@ -36,5 +36,18 @@ In this section you will find a self-evaluation, the experience and lessons lear
 <a name="item6"></a>
 ### Guadalupe Plaza Gómez.
 
+I consider that it has been a very long project and that it has required a lot of time, in our team we met every Friday from the very first minute and still, in the end, we have not had enough time. 
+
+I also consider it a complex practice in the sense that you cannot afford not to keep it up to date, if you take it up the project again after a while you might lose track of what was going on, and now that the delivery date is approaching, you realize that loosing time could be fatal.
+
+Also, although the second work of the subject has been related to the project of the laboratory, even so, I believe that it has occupied too much time and I thought I would enought have enought time.
+
+Regarding the tools we have been taught, I think GitHub has been really useful and that the knowledge acquired by using it for this project, is going to help me a lot in the long run. The other tools like Maeven and Junit have been useful too, but personally their difficulty curve combined with the lack of time, made learning them difficult, and I do not see myself using them in the future as much as GitHub, at least rigth now.
+
+Regarding the experiences and lessons learned more related to teamwork, I think all members have worked hard and communication between us has been good. Whenever I have raised a doubt the other members of my team have been available to solve it, also, whenever we have had to make a decision, small or big, we were all present, so all members have shown interest in the work and we have prioritized it.
+
+At first, we all worked together but then we started working in groups of two, which made communication easier and I think this allowed us to work faster.
+
+
 
 
