@@ -51,4 +51,4 @@ Because we realize that some changes have to be made with the implementation of 
 Therefore, the implementation of the persistence part of use case 1 is again reviewed, now that the tables for the database are being made, important improvements can be made.
 
 
-
+### Design of the Use Case 5.
