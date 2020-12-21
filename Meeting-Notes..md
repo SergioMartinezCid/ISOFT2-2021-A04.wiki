@@ -36,9 +36,9 @@ In this section you can find the links to the documents with what is discussed i
 ## December.
 
 - ### Week [07/12/2020].
- - [Meeting 11/12/2020]
+  - [Meeting 11/12/2020]
 
 - ### Week [14/12/2020].
- - [Meeting 18/12/2020]
+  - [Meeting 18/12/2020]
 
   
