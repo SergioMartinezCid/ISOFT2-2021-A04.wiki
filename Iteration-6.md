@@ -1,1 +1,5 @@
-Section that will contain information related to the iteration 6
+****
+
+Section that will contain information related to the iteration 6.
+
+****
