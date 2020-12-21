@@ -56,7 +56,7 @@ For the **Analysis Diagram** we will have three classes, which type will be:
 </p>
 
 
-During this week the design diagram of Use Case 4 has been created, the different classes have been grouped into three different packages:
+During this week the design diagram of Use Case 4 has been created, the different classes have been grouped into two different packages:
 
 - **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(1)**
   - JPanelPayment.
