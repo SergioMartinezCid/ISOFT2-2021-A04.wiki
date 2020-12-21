@@ -139,7 +139,7 @@ As mentioned above other corrections have been made. The design diagram of Use C
 
 - **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(2)**
   - JPanelIngredients.
-  - Observer,
+  - Observer.
 
 - **Domain:** here we will find the classes that encapsulate the behavior of the use case specification. **(1)**
   - IngredientControl.
