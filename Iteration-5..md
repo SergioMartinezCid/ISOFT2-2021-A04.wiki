@@ -45,6 +45,13 @@ This week other things came up that did not make it possible to complete these t
 
 - As the **DAOs** still needed a review, the implementation of these part is again reviewed, now with the tables already completed and with the arrangements of the previous weeks, most problems related to this part can be solved to continue.
 
+  [Diagram made by **Work Team 2**].
+<p align="center">
+  <img width="700" height="330" src="https://user-images.githubusercontent.com/72973315/102807633-4fb4de00-43bf-11eb-964b-8685ece6f60c.png">
+</p> 
+
 - As the **broker** needed a revision as well, the implementation was completed so that it can be used by all.
 
 - **Use Case 3** needed a revision of the implementation of the presentation part, so it had to be reviewed again and some important changes were made.
+
+- Testing of the **Use Case 2**.
