@@ -36,7 +36,7 @@ In this section you will find a self-evaluation, the experience and lessons lear
 <a name="item6"></a>
 ### Guadalupe Plaza Gómez.
 
-I consider that it has been a very long project and that it has required a lot of time, in our team we met every Friday from the very first minute and still, we have not had time to spare,
+I consider that it has been a very long project and that it has required a lot of time, in our team we met every Friday from the very first minute and still, we have not had time to spare.
 
 I also consider it a complex practice in the sense that you cannot afford not to keep it up to date, if you take it up the project again after a while you might lose track of what was going on, and now that the delivery date is approaching, you realize that loosing time could be fatal.
 
@@ -48,6 +48,10 @@ Regarding the experiences and lessons learned more related to teamwork, I think 
 
 At first, we all worked together but then we started working in groups of two, which made communication easier and I think this allowed us to work faster.
 
+As I mentioned before I believe that communication is very important, I have always tried to ask the doubts that I have had, but we can always miss something, for example without wanting to, I eliminated a very important branch, when I realized I contacted one of my colleagues who was able to solve it immediately, there I realized that although I always ask before doing things, it is even advisable to talk more, even if you are afraid to ask the same thing.
 
+Also, being such a big team project you realize how your work depends on the work of the others, and how if you do not organize yourself well, you can delay everyone's work as a domino effect.
 
+Comment also, that once the weeks pass, you realised the things that you could have done differently and you have the feeling of going back to fix something, but you also realised that you have to move forward, that it would be worse to modify the planning to fix some minor things and the overall project could be ruin.
 
+Finally, after all that was said before, I think that after all the work, effort and time dedicated to the practice I would like to think that we have accomplished some goals of the course such as applying the principle of divide and conquer and that our effort will be rewarded.
