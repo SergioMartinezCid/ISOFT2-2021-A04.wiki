@@ -52,3 +52,14 @@ Therefore, the implementation of the persistence part of use case 1 is again rev
 
 
 ### Design of the Use Case 5.
+
+During this week the design diagram of Use Case 5 has been created, the different classes have been grouped into two different packages:
+
+- **Presentation:** we will have the classes that mediate the interaction between the system and the environment. **(1)**
+  - JPanelStatistics.
+
+- **Domain:** here we will find the classes that encapsulate the behavior of the use case specification. **(2)**
+  - StatisticsControl.
+  - GenerateStatistics.
+
+In addition, these packages and these classes named above, are found inside the package called **UC5**. 
