@@ -36,7 +36,7 @@ In this section you will find a self-evaluation, the experience and lessons lear
 <a name="item6"></a>
 ### Guadalupe Plaza Gómez.
 
-I consider that it has been a very long project and that it has required a lot of time, in our team we met every Friday from the very first minute and still, in the end, we have not had enough time. 
+I consider that it has been a very long project and that it has required a lot of time, in our team we met every Friday from the very first minute and still, we have not had time to spare,
 
 I also consider it a complex practice in the sense that you cannot afford not to keep it up to date, if you take it up the project again after a while you might lose track of what was going on, and now that the delivery date is approaching, you realize that loosing time could be fatal.
 
