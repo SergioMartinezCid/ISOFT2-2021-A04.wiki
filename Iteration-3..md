@@ -16,7 +16,7 @@ It has been established that the approximate duration of the iteration 3 would b
 
 ---
 
-## Sixth Week [11/16/2020].
+## Sixth Week [23/11/2020].
 
 During this week the planning of the project is raised again, saying that in order to get everything in a more organized way it is convenient that we make a **Gantt Diagram** before going any further with the iterations.
 
