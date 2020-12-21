@@ -36,7 +36,7 @@ In this section you can find the links to the documents with what is discussed i
 ## December.
 
 - ### Week [07/12/2020].
-  - [Meeting 11/12/2020]
+  - [Meeting 11/12/2020](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Meeting%20Notes/Meeting-2020-12-11.docx?d=wc854ee8d5fe046b693dc394a6fca877b&csf=1&web=1&e=UCFN8T)
 
 - ### Week [14/12/2020].
   - [Meeting 18/12/2020]
