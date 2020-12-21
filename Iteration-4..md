@@ -1,0 +1,36 @@
+****
+
+Section that will contain information related to the iteration 4.
+
+****
+
+It has been established that the approximate duration of iteration 4 would be **one week**, with a cost of **480€** and is in the **Construction phase**, as is iteration **2** and **3**.
+This iteration in the project planning would be located in the calendar in the following days:
+
+<p align="center">
+  <img width="700" height="530" src="https://user-images.githubusercontent.com/72973315/102774032-7b69a100-438a-11eb-9be8-9c6add5129e7.png">
+</p>
+<p align="center">
+  <img width="700" height="290" src="https://user-images.githubusercontent.com/72973315/102774100-9dfbba00-438a-11eb-95bc-c88031f5d29b.png">
+</p>
+
+---
+
+## Seventh Week [30/11/2020].
+
+We reviewed the work previously done and tried to resolve the main doubts. Some things were notified that were wrong, for example there were some errors with the implementations of the DAOs of the **Use Case One**, so a **change request** was made to be able to fix it.
+After some reorganization of the project, it was decided to establish the objectives of this iteration and to distribute the workload.
+
+
+## Tasks that were done.
+
+The way to organize the workload remains the same, the team continue to use GitHub to work in parallel with the same pairs, this week the tasks that were assigned were:
+
+- **Work Team 1:** Testing of the Use Case 1 and Implementation of Use Cases 4 and 5. 
+- **Work Team 2:** Data Base diagram and documentations (+ .sql file).
+- **Work Team 3:** Testing of the Use Case 2.
+
+We are in a point of the project where the use of **JUnit** is necessary.
+
+
+
