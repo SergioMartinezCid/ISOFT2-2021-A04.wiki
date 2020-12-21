@@ -15,6 +15,7 @@ This iteration in the project planning would be located in the calendar in the f
 ## Eighth Week [07/12/2020].
 
 We reviewed the work done in the previously iteration and tried to resolve the issues that have arisen. Some things were notified that were not quite right, for example there were some errors with the implementations of the DAOs of the **Use Case One**, the implementation of the **presentation** of the **Use Case 3** was incomplete or that the implementation of the **Broker** was not finished.
+
 After some reorganization of the project, it was decided to establish the objectives of this iteration and to distribute the workload.
 
 
