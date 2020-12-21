@@ -19,6 +19,9 @@ This iteration in the project planning would be located in the calendar in the f
 ## Seventh Week [30/11/2020].
 
 We reviewed the work previously done and tried to resolve the main doubts. Some things were notified that were wrong, for example there were some errors with the implementations of the DAOs of the **Use Case One**, so a **change request** was made to be able to fix it.
+
+The **second theoretical work** of the course is reviewed, and the decision is made that in order to advance more quickly, the **Testing** part would be done with the purpose of doing also the theoretical work.
+
 After some reorganization of the project, it was decided to establish the objectives of this iteration and to distribute the workload.
 
 
@@ -31,6 +34,21 @@ The way to organize the workload remains the same, the team continue to use GitH
 - **Work Team 3:** Testing of the Use Case 2.
 
 We are in a point of the project where the use of **JUnit** is necessary.
+
+
+### Testing of the Use Case 1 and Implementation of Use Cases 4 and 5.
+
+
+
+### Data Base diagram and documentations (+ .sql file).
+
+
+
+### Testing of the Use Case 2.
+
+Because we realize that some changes have to be made with the implementation of Use Case 2 it is decided that the testing of this part cannot be done yet. 
+
+Therefore, the implementation of the persistence part of use case 1 is again reviewed, now that the tables for the database are being made, important improvements can be made.
 
 
 
