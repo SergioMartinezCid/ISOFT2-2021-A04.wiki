@@ -34,6 +34,10 @@ In this section you will find a self-evaluation, the experience and lessons lear
 I think this project is quite long, which can make you not want to do it. It is very good that a subject is dedicated to teaching teamwork to learn to make decisions, to be part of a team, to help each other, as a way to start in the world of work. This can improve the oral comunication among workers, because there is some person that is not very good in comunication with the rest and that is a good skills to improve
 
 Like many people in a group work environment, git can be a tool for teamwork because it helps to have things more current, to what others have done ... And thus not delay the software development.
+As in many places you ask yourself what you do what you do... In this case I think is team work, communication, git and software
+
+I have already worked in enough jobs and I have not seen that things are done as the subject wants to show us, the only thing that I have seen that is more similar are the meetings that in the workplace barely last 10 minutes which is based on this is what that I have and this is what I think should be done and little else with the intention that future student could be more prepare or a little interview to see what the other person want it
+Is possiblte that this problem is fault of the work place more than University 
 
 
 ---
