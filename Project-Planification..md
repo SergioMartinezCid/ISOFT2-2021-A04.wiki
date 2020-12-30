@@ -43,9 +43,6 @@ The project would be distributed over time as follows:
   <img width="700" height="400" src="https://user-images.githubusercontent.com/72973315/99255538-5b3b4500-2814-11eb-8253-c9b627db244c.png">
 </p>
 
-<p align="center">
-  <img width="700" height="300" src="https://user-images.githubusercontent.com/72973315/99255567-67bf9d80-2814-11eb-9150-14d1244c7aeb.png">
-</p>
 
 For the planning of the days, neither weekends nor holidays have been taken into account.
 
