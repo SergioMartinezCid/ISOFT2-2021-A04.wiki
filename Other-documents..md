@@ -19,3 +19,8 @@ The **Configuration Management Plan** document:
 The **Database** document:
 
 - [Database](https://pruebasaluuclm.sharepoint.com/:f:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/PDF/Database%20documentation?csf=1&web=1&e=0x3bEh)
+
+The **Testing report** document:
+
+- [Testing](https://pruebasaluuclm.sharepoint.com/:f:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/PDF/Testing%20document?csf=1&web=1&e=jaRWnx)
+
