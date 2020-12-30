@@ -8,9 +8,7 @@ It has been established that the approximate duration of **Iteration 6** would b
 
 This iteration in the project planning would be located in the calendar in the following days:
 
-<p align="center">
-  <img width="700" height="330" src="https://user-images.githubusercontent.com/72973315/102774540-7822e500-438b-11eb-8218-d19edf171c41.png">
-</p>
+![calendario 3](https://user-images.githubusercontent.com/72974223/103382818-ab364880-4af0-11eb-9fd1-a25e8ec2c069.png)
 
 It has been decided to extend a few more days the completion of the project.
 
