@@ -27,6 +27,21 @@ At the personal level, I did not like the pace it took me to discover some techn
 <a name="item2"></a>
 ### Maciej Nalepa.
 
+In my view the project was based on great fundamental ideas of teamwork.
+However, it was an enourmous challenge to keep track even of the project pieces, because there were some many things to keep in mind while working on it.
+Only our leader was capable of fully understanding the concept and was our first source of help and mentoring.
+Many parts of the communication could have been improved, especially difficult at the beginning was the lack of standards describing how do we summarize or split the work.
+This lack of standards was caused by the fact that the collaboration tools we were using were not yet known well by every team member, which later resulted in losing some time during inception and elaboration phase.
+
+The amount of time and work necessary to carry out the project is sufficient for a well organized team, but I had to learn a lot during this practice.
+The project is very big and the same time it introduces a lot of new concepts and more importantly tools which I had to use for the first time.
+This has lead to some errors and problems which we later had to spend time fixing - usually by the other team member who understood the tool or concept at a higher level.
+Although it is true that I have learned again how difficult it is to work together, communicate in an organized way and understand each others code or ideas.
+
+The best part of the project was the possibility of learning from each other.
+Because everyone had his learning pace it was a perfect way to gain more knowledge with less effort, but still the time was limiting factor and many things are left understood well only by some group members, while others have barely touched some important elements in the project.
+
+
 ---
 <a name="item3"></a>
 ### Daniel Espinar Jiménez.
