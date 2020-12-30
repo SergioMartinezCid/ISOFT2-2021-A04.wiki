@@ -22,7 +22,7 @@ In this section you can find the links to the documents with what is discussed i
   - [Meeting 06/11/2020](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/PDF/Meeting%20Notes%20documentation/Meeting-2020-11-06.pdf?csf=1&web=1&e=2lamZo)
 
 - ### Week [09/11/2020].
-  - [Meeting 13/11/2020]()
+  - [Meeting 13/11/2020](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/PDF/Meeting%20Notes%20documentation/Meeting-2020-11-13.pdf?csf=1&web=1&e=U6MRql)
 
 - ### Week [16/11/2020].
   - [Meeting 20/11/2020]()
