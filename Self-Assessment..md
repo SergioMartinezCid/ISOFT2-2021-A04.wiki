@@ -30,6 +30,11 @@ At the personal level, I did not like the pace it took me to discover some techn
 ---
 <a name="item3"></a>
 ### Daniel Espinar Jiménez.
+First of all I think that this project is quite big, but you can learn a lot about tools like maven and its utility. In my opinion, this project has been difficult mainly because of lack of experience using the tools (git should be explained sooner in the career by the way, it is pretty useful) and lack of communication between the members of the group. For this kind of project it is needed a big responsibility of each member, which does not exist because you can’t really notice this from the beginning, leading to the situation where some members are working more or less at it should be and others not (thinking it is a lighter project than it really is).
+
+The difference in knowledge between different members made the project got stuck and had some members losing extra time helping/doing the parts of this members. I think that we should have been more guided during this project so it was under control and not a complete mess with some deadlines. Sometimes having the theory is not enough to put something into practice, and some more practical examples could have been a great help.
+
+However, with this project you can really see (if you work on the project) the advantages of working in a parallel way in different features and having a iterative and incremental way of working.
 
 ---
 <a name="item4"></a>
