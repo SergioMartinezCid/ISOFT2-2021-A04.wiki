@@ -15,8 +15,8 @@ It has been decided to extend a few more days the completion of the project.
 
 ## Eleventh Week [28/12/2020].
 
-We reviewed the work we done and finnished to correct the eror in the differents Uses Cases from the software. Moreover, the testing cases was finished and started to make the different release of the Uses Cases parts. Moreover, the software and documentation was put the finishing touches 
+We reviewed the work we done and finnished to correct the eror in the differents Uses Cases from the software. Moreover, the testing cases was finished and started to make the different release of the Uses Cases parts. Moreover, the software and documentation was put the finishing touches and correct the problem was generated it.
 
-The member of the groups send their opinion about the project on the wiki
+The member of the groups send their opinion about the project on the wiki.
 
 
