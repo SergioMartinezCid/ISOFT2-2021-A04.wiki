@@ -1,5 +1,3 @@
-****
-
 Section that will contain information related to the iteration 5.
 
 ****
@@ -9,9 +7,8 @@ It has been established that the approximate duration of iteration 5 would be al
 This iteration in the project planning would be located in the calendar in the following days:
 
 
-<p align="center">
-  <img width="700" height="330" src="https://user-images.githubusercontent.com/72973315/102774463-532e7200-438b-11eb-992a-f0d7864a4176.png">
-</p>
+![](![Calendario](https://user-images.githubusercontent.com/72974223/103382410-3f071500-4aef-11eb-9fd7-86d8f2049467.png))
+
 
 ## Eighth Week [07/12/2020].
 
