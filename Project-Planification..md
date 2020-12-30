@@ -71,5 +71,10 @@ With regard to the planning part with the distribution of work, it has been esta
 
 An update on the project planning is made, so that before moving forward it is decided to make a **Gantt Diagram** around the sixth week.
 
-![Captura de pantalla (523)](https://user-images.githubusercontent.com/72974223/103383894-bab79080-4af4-11eb-93e5-22e095e719e2.png)
+<p align="center">
+  <img width="700" height="400" src="https://user-images.githubusercontent.com/72974223/103385123-6b279380-4af9-11eb-9d4f-873e8d65905a.jpg">
+</p>
+
+
+
 
