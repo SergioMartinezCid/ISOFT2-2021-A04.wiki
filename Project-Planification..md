@@ -1,4 +1,4 @@
-****
+![](https://github.com/SergioMartinezUCLM/ISOFT2-2021-A04/blob/main/Gantt%20Diagram.png?raw=true)****
 
 Section that will contain information related to the project planification.
 
