@@ -57,3 +57,11 @@ This week other things came up that did not make it possible to complete these t
 - **Use Case 3** needed a revision of the implementation of the presentation part, so it had to be reviewed again and some important changes were made.
 
 - Testing of the **Use Case 2**.
+
+## Ninth Week [14/12/2020].
+We reviewed the work done in the previously iteration and tried to resolve the issues that have been asked.
+After establish the objectives of this iteration and to distribute the workload, we began to work on the last things of the project, in this case we focused in correct error form the software and the Testing of Use Case 3,4,5
+
+## Tenth Week [21/12/2020].
+In the last week, we observed that the software was not completed yet, so for this reason this week was used to  correct the mistakes with SQLDatabase to make a good connection. The next was created a graphic interfaz to make the software more easy to use it. Moreover, the implementation of Uses Cases that had mistakes or did not work well was revised and attempt to solve the problem with them
+
