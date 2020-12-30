@@ -15,16 +15,10 @@ This iteration in the project planning would be located in the calendar in the f
 It has been decided to extend a few more days the completion of the project.
 
 
-## Ninth Week [14/12/2020].
+## Eleventh Week [28/12/2020].
 
-We reviewed the work done in the previously iteration and tried to resolve the issues that have been asked.
+We reviewed the work we done and finnished to correct the eror in the differents Uses Cases from the software. Moreover, the testing cases was finished and started to make the different release of the Uses Cases parts. Moreover, the software and documentation was put the finishing touches 
 
-After establish the objectives of this iteration and to distribute the workload, we began to work on the last things of the project.
-
-
-## Tasks that were done.
-
-Since the delivery date is near, it was decided that we are going to continue with the strategy where when a group member sees something that is missing, needs revision, or is not quite right, through a template in the issues will notify the other members of what they have seen.
-
+The member of the groups send their opinion about the project on the wiki
 
 
