@@ -4,7 +4,7 @@ Section that will contain information related to the iteration 5.
 
 ****
 
-It has been established that the approximate duration of iteration 5 would be also of **one week**, with a cost of **480€** and is in the **Transition phase**.
+It has been established that the approximate duration of iteration 5 would be also of **three weeks**, with a cost of **1440€** and is in the **Transition phase**.
 
 This iteration in the project planning would be located in the calendar in the following days:
 
