@@ -6,7 +6,7 @@ Section that will contain information related to the project planification.
 
 Information of the project documentation: [Planification](https://pruebasaluuclm.sharepoint.com/:w:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/Planification.docx?d=w8d748f12ac764acd8c1d1e82ec188f2a&csf=1&web=1&e=pv5lTm)
 
-The planning of the project has a duration of approximately **two weeks** although a small modification was made at the beginning of the third week.
+The planning of the project has a duration of approximately **two weeks** although a small modification was m<ade at the beginning of the third week.
 
 To start working on the project, the main functional requirements and use cases were defined, along with priority and possible duration in each of the phases.
 
@@ -42,7 +42,9 @@ The project would be distributed over time as follows:
 <p align="center">
   <img width="700" height="400" src="https://user-images.githubusercontent.com/72973315/99255538-5b3b4500-2814-11eb-8253-c9b627db244c.png">
 </p>
-![Calendario](https://user-images.githubusercontent.com/72974223/103384185-c35c9680-4af5-11eb-9453-5bdb77ddd304.png)
+
+![Calendario](https://user-images.githubusercontent.com/72974223/103384185-c35c9680-4af5-11eb-9453-5bdb77ddd3
+04.png)
 
 
 For the planning of the days, neither weekends nor holidays have been taken into account.
