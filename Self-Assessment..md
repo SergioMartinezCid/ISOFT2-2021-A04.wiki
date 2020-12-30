@@ -54,6 +54,10 @@ However, with this project you can really see (if you work on the project) the a
 ---
 <a name="item4"></a>
 ### Piotr Maliszewski.
+The project was enormous. The worst think was that nobody had a good experience of doing something like that. Gaining the experience cost the most amount of time. Although mere application is not that big (without taking into consideration the data base), but planification, testing, design, creation of documentation, all of it were aspects of software development that were new. I think that if it were possible to do that project with people that already had experience, it would be much easier, because we could learn on the experience of others. Theory is not everything. The theory only allows us to understand some aspects, but the pracitise, we have to learn by ourselves.
+
+Learning how to use git in the collaboratory repo was something new for me, and it ordered a usage of that tool. I also learnt a lot of more or less useful activities as doing testing or designing (I don't want to do anything of it, so probably I will have just memories of doing it, or I will use it at some point in the future, who knows). 
+
 ---
 <a name="item5"></a>
 ### Jesús Burgos Baena.
