@@ -23,12 +23,12 @@ The project has a duration of nine weeks, where the duration of each of the iter
 |    2        | Construction  |      1        |    480€       |      
 |    3        | Construction  |      1        |    480€       |        
 |    4        | Construction  |      1        |    480€       |         
-|    5        | Transition    |      1        |    480€       |         
+|    5        | Transition    |      1        |   1440€       |         
 |    6        | Transition    |      1        |   2000€       |     
    
 
 
-Taking the above table into account, the project will have a **total cost of 5880€**
+Taking the above table into account, the project will have a **total cost of 6840€**
 The project would be distributed over time as follows:
 
 <p align="left">
