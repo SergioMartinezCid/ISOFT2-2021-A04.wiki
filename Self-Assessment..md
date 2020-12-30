@@ -16,6 +16,12 @@ In this section you will find a self-evaluation, the experience and lessons lear
 ---
 <a name="item1"></a>
 ### Sergio Martínez Cid.
+I feel that from all the things that I have learnt from the lab sessions, the one I think is the most important would be proper communication. Most of our mistakes came from lack of communication and the vast majority of the delays could have been avoided as well. Another important thing I learnt was planning and its importance. I feel that putting the project plan into practice was essential to solidify what we have studied in the theory classes. When it comes to Git and Maven, I was already familiar with Git and I have used tools somewhat similar to Maven, so what I learnt about those topics mostly came from the theory. Finally, my experience with testing and maintenance was undermined by the deadline and substantial workload at the time.
+
+At the personal level, I enjoyed putting into practice lots of concepts that had remained in the theory until this course, namely planning and the concept of iterative and incremental. At the group level, it was interesting to work on a large project where we could work in parallel without too much trouble. At the subject level, I find that the structure of the lab sessions perfectly suit the theory.
+
+At the personal level, I did not like the pace it took me to discover some technical details. While I am comfortable using Git and Maven, it took me too much time to figure out some of the details of using GitHub in a collaborative way (the fact that issues can be used as notes in the Kanban projects, milestones, the data that can be found in the Insights section…). At the group level, I had trouble with the wide gaps of knowledge between the team members. This limited the level of parallelism of project far more than I anticipated. At the subject level, I did not like the overwhelming freedom that we were given on topics that we were recently introduced to. While this sort of freedom makes sense in design and implementation, I found that it would have been extremely beneficial to have better references for comparison than what we were provided.
+
 
 ---
 <a name="item2"></a>
