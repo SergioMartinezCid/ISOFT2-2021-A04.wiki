@@ -44,7 +44,7 @@ The project would be distributed over time as follows:
 </p>
 
 <p align="center">
-  <img width="700" height="400" src="https://user-images.githubusercontent.com/72974223/103384754-d1131b80-4af7-11eb-90c4-97db33806d90.png">
+  <img width="700" height="400" src="https://user-images.githubusercontent.com/72974223/103384956-a5446580-4af8-11eb-9cf1-f3820ebcf1ab.png">
 </p>
 
 
