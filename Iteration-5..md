@@ -8,6 +8,14 @@ It has been established that the approximate duration of iteration 5 would be al
 
 This iteration in the project planning would be located in the calendar in the following days:
 
+December						
+						
+M	T	W	T	F	S	S
+	1	2	3	4	5	6
+8	9	10	11	12	13	14
+15	16	17	18	19	20	21
+22	23	24	25	26	27	28
+
 <p align="center">
   <img width="700" height="330" src="https://user-images.githubusercontent.com/72973315/102774463-532e7200-438b-11eb-992a-f0d7864a4176.png">
 </p>
