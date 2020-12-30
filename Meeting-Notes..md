@@ -6,7 +6,7 @@ In this section you can find the links to the documents with what is discussed i
 ## October.
 
 - ### Week [12/10/2020].
-  - [Meeting 16/10/2020]()
+  - [Meeting 16/10/2020](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/IngieneriadelSoftware/Documentos%20compartidos/General/PDF/Meeting%20Notes%20documentation/Meeting-2020-10-16.pdf?csf=1&web=1&e=Xs7zIN)
 
 - ### Week [19/10/2020].
   - [Meeting 21/10/2020]()
