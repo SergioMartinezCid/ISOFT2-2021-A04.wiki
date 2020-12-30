@@ -23,7 +23,7 @@ The project has a duration of nine weeks, where the duration of each of the iter
 |    2        | Construction  |      1        |    480€       |      
 |    3        | Construction  |      1        |    480€       |        
 |    4        | Construction  |      1        |    480€       |         
-|    5        | Transition    |      1        |   1440€       |         
+|    5        | Transition    |      3        |   1440€       |         
 |    6        | Transition    |      1        |   2000€       |     
    
 
