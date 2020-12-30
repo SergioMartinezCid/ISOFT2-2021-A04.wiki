@@ -7,7 +7,7 @@ It has been established that the approximate duration of iteration 5 would be al
 This iteration in the project planning would be located in the calendar in the following days:
 
 
-![Calendario](https://user-images.githubusercontent.com/72974223/103382410-3f071500-4aef-11eb-9fd7-86d8f2049467.png)
+![Calendario](https://user-images.githubusercontent.com/72974223/103382543-bd63b700-4aef-11eb-886f-aedb19998202.png)
 
 
 
